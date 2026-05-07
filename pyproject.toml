@@ -1,0 +1,27 @@
+[project]
+name = "elboletin"
+version = "0.1.0"
+description = "Plataforma descentralizada de información de mercado minorista"
+authors = [
+    {name = "jamoralesva"}
+]
+readme = "README.md"
+requires-python = ">=3.13,<4.0.0"
+dependencies = [
+    "langgraph (>=1.1.10,<2.0.0)",
+    "pyro-ppl (>=1.9.1,<2.0.0)",
+    "typer (>=0.25.1,<0.26.0)"
+]
+
+[tool.poetry]
+# Configuramos explícitamente dónde están los paquetes
+packages = [{include = "src"}]
+
+[tool.poetry.scripts]
+boletin-cli = "src.presentation.channels.cli:cli"
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+

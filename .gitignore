@@ -1,0 +1,82 @@
+# --- Python & Poetry ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- Entornos Virtuales ---
+# Ignora la carpeta de entorno virtual que Poetry crea dentro del proyecto
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# --- Poetry específico ---
+# Si prefieres que el lock file no se suba (no recomendado para apps), descomenta la siguiente línea:
+# poetry.lock
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints
+
+# --- Pruebas y Cobertura ---
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.hypothesis/
+.pytest_cache/
+.pytest_cache/
+
+# --- Variables de Entorno (SEGURIDAD) ---
+.env
+.env.local
+.env.*
+.secrets
+
+# --- Configuraciones de IDE ---
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# PyCharm / IntelliJ
+.idea/
+
+# Mac OS
+.DS_Store
+
+# --- Archivos de registro (Logs) ---
+*.log
+pip-log.txt
+
+# --- El Boletín (Datos temporales de demo) ---
+# Si generas archivos de imagen de cuadrantes para la demo, podrías ignorarlos aquí
+src/presentation/assets/bulletins/*.png
